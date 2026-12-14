@@ -1,3 +1,11 @@
+>
+>
+>⚠️ **本工具已停止维护，重大更新已迁移至 [FireflyVault](https://github.com/fghdz/FireflyVault)**
+>
+> 新版支持把相册藏进一张普通图片直接用微信 / QQ 发送，加密更快、校验更严，**旧版加密包（.enc ZIP）可以直接解开**。请移步新版使用。
+
+
+
 # SwiftImageEncrypt
 快速图片加密
 # 图片加密解密工具 (Image Encryption/Decryption Tool)
