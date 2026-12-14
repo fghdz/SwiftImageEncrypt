@@ -888,5 +888,55 @@
         updateDecryptFileList();
     </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"54d37fb3eec7457d83784234f30440ca","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<!-- 新版引导弹窗：粘贴到旧版 index.html 的 </body> 之前 -->
+<script>
+(function(){
+  var KEY='fy-mig-v1';                  // 以后想让所有人再看一次，把 v1 改成 v2 即可
+  var NEW='https://fghdz.github.io/FireflyVault/';  // 换成你新站的实际地址
+  try{ if(localStorage.getItem(KEY)) return; }catch(e){}
+  try{ localStorage.setItem(KEY,'1'); }catch(e){}   // 弹出即记为"看过"，只弹这一次
+
+  var css=document.createElement('style');
+  css.textContent=
+    '#fyMig{position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;'
+    +'background:rgba(14,24,22,.55);padding:20px;opacity:0;transition:opacity .25s;'
+    +'font:15px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}'
+    +'#fyMig.on{opacity:1}'
+    +'#fyMig .box{background:#F3F8F5;color:#1F2E2A;border-radius:16px;max-width:400px;width:100%;'
+    +'padding:26px 24px;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:translateY(10px);transition:transform .25s}'
+    +'#fyMig.on .box{transform:none}'
+    +'#fyMig h3{margin:0 0 10px;font-size:18px;color:#20403A}'
+    +'#fyMig p{margin:0 0 18px;font-size:13.5px;color:#5C716B}'
+    +'#fyMig b{color:#1F2E2A}'
+    +'#fyMig a{display:block;text-align:center;background:#2E8B74;color:#fff;text-decoration:none;'
+    +'border-radius:10px;padding:11px;font-weight:700;margin-bottom:6px}'
+    +'#fyMig a:hover{background:#267863}'
+    +'#fyMig button{display:block;width:100%;border:none;background:none;color:#8FA79E;'
+    +'font-size:12.5px;cursor:pointer;padding:6px;font-family:inherit}'
+    +'#fyMig button:hover{color:#5C716B}';
+  document.head.appendChild(css);
+
+  var d=document.createElement('div');
+  d.id='fyMig';
+  d.setAttribute('role','dialog');
+  d.innerHTML='<div class="box">'
+    +'<h3>这个工具有新版本了</h3>'
+    +'<p>照片可以直接<b>藏进一张图片</b>里发微信、QQ，加密更快、校验更严，'
+    +'<b>旧版打的加密包新版都能解</b>。这边不再更新，建议换过去用。</p>'
+    +'<a href="'+NEW+'" target="_blank" rel="noopener">前往新版 · 萤火相册库 →</a>'
+    +'<button data-x>继续用旧版</button>'
+    +'</div>';
+  function close(){ d.remove(); }
+  d.addEventListener('click',function(e){
+    if(e.target===d||e.target.closest('a,[data-x]')) close();
+  });
+  document.addEventListener('keydown',function h(e){
+    if(e.key==='Escape'){ close(); document.removeEventListener('keydown',h); }
+  });
+  document.body.appendChild(d);
+  requestAnimationFrame(function(){ d.className='on'; });
+})();
+</script>
+
 </body>
 </html>
